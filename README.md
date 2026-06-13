@@ -31,7 +31,7 @@ python 00_scrape.py
 # Ingest into Mongo
 python 01_ingest.py
 
-# Process data with Spark (if Java > 17, use bundled JDK in .java/)
+# Process data with Spark (requires Java 11 or 17 installed)
 python 02_spark_process.py
 
 # Run Streamlit dashboard
